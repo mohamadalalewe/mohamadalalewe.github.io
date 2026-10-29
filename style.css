@@ -1,0 +1,692 @@
+             html {
+               scroll-behavior: smooth;
+             }
+            /*Hintergrund für die gesamte Seite */
+            body {
+                background-color: #ace4da;
+                font-family:Arial,sans-serif;
+                color: #333333;
+                line-height: 1.6;
+                margin: 0;
+                padding: 0;
+            }
+           /* Die Navigation schicker machen */
+           .nav {
+               background-color: #333;
+               padding: 15px 30px;
+               display: flex !important;
+               gap:  30px !important;
+               justify-content: flex-end;
+               
+           } 
+           .nav a {
+               color: #ffffff;
+               text-decoration: none;
+               font-weight: bold;  
+               font-size: 16px;
+               
+           }
+           .nav a:hover {
+            color: #4caf50; /* Farbe ändert sich beim Drüberfahren */
+           }
+           /* Das Design für den  einträge Container */
+
+           .section {
+                
+            background-color: #ffffff;
+            margin: 30px auto;
+            padding: 25px;
+            width:  90%;
+            max-width: 1200px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+            }
+           
+          /*Der Container für den gesamten lebenslauf*/
+          .lebenslauf-section {
+            background-color: #ffffff;
+            margin: 30px auto;
+            padding: 25px;
+            width:   90%;
+            max-width: 1200px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+           }
+           /*Die hauptüberschrift lebenslauf*/
+           .cv-header-container {
+            background-color: #ffffff;
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            box-sizing: border-box;
+           }
+           .cv-header-container h2 {
+            margin:0;
+            text-align: center;
+            font-size: 28px;
+            color: #333333 !important;
+           }
+           /*Die Bereiche- Überschriften*/
+           .lebenslauf-section h3 {
+            font-size: 20px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            padding-bottom: 6px;
+            /* leichte Trennlinie*/
+            border-bottom: 2px solid #ddd;
+           }
+
+           
+           /*Jede Zeile*/
+           .cv-row {
+            display: grid;
+            grid-template-columns: 360px 1fr;
+            padding: 8px 0;
+            align-items: baseline;
+            word-break: break-word;
+           }
+           /*Die linke Seite*/
+           .label {
+            font-weight: bold;
+            text-align: left;
+            color: #333;
+           }
+           .cv-points {
+            margin: 8px 0 0 0;
+            padding-left: 20py;
+            list-style-type: disc;
+           }
+           .cv-points li {
+            margin-bottom: 5px;
+            color: #444;
+           }
+           /*Text links und Bild rechts im Über-mich Bereich*/
+           .about-content {
+             display: flex;
+             flex-direction: row;
+             align-items: stretch;
+             justify-content: center;
+             gap: 40px;
+             max-width: 900px;
+             margin: 0 auto;
+             padding: 40px;
+           }
+
+           .about-content p {
+            flex: 1;
+             margin: 0;
+             padding: 30px;
+             background-color: #ffffff;
+             border-radius: 8px;
+             box-shadow: 0px 4px 15px #110d33;
+             font-size: 1.1rem;
+             line-height: 1.6;
+           }
+            /*Beginnt der Bild Container*/
+         #ueber-mich-bild {
+            flex: 0 0 320px;
+            background-image: url("mein-foto.jpg");
+            background-size: cover;
+            background-position: top center;
+            background-repeat: no-repeat;
+            border-radius: 8px;
+            box-shadow: 0px 4px 15px #110d33;
+            
+           
+         
+         
+            
+         }
+        /*Entet der Bild Container*/
+   
+         /* Lebenslauf überschrift h1*/ 
+         .lebenslauf-section h2, #projekte h2, #skills h2, #ueber-mich h2,.contact-header h2 {
+            display: inline-block !important;
+            border-bottom: 4px solid #4caf50 !important;
+            padding-bottom: 8px !important;
+            margin-bottom: 25px !important;
+
+         }
+          
+         .projcts-container {
+            display: flex !important;
+            gap: 25px !important;
+            justify-content: space-between !important;
+            width: 100%;
+         }
+          
+         .project-card {
+            flex: 1 !important;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid #4caf50;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+            }
+
+         .signature-line {
+            display: flex;
+            gap: 15px;
+         }
+         .signature-title {
+            font-weight: bold;
+            min-width: 60px;
+            color: #333333;
+         }
+
+         .signature-content {
+            color: #333333;
+         }
+         .cv-part-divider {
+            border: 0;
+            border-top: 1px solid #5e6864;
+            margin-top: 40px;
+            margin-bottom: 30px;
+
+         }
+         /* Styling für die gesamte Kontakkt-Sektion*/
+         
+         
+         .contact-container {
+            display: flex;
+            gap: 40px;
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+         }
+         /* Konaktdaten*/
+         .contact-section {
+            background-color: #ffffff;
+            margin: 30px auto;
+            padding: 25px;
+            width:   90%;
+            max-width: 1200px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+         }
+         .contact-header {
+            text-align: left;
+            margin-bottom: 30px;
+            width: 100%;
+         }
+         .contact-content {
+            display: flex !important;
+            justify-content: space-between !important; /* Verteiltlimksund rechts gleichmä0ig*/
+            gap: 100px !important;                      /* Abstand zwischen den beiden Spalten*/
+            align-items: flex-start !important;
+            width: 100% !important;
+
+         }
+         /* Jede Seite bekommt 50% Bereite*/
+
+         .contact.info, .message-field {
+            width: 50% !important;
+            flex: none !important;
+            box-sizing: border-box !important;
+         }
+         
+         /* Rechte Seite (Textfeld & Button)*/
+         .message-field {
+            width: 100%;
+         }
+         .inner-form-box {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 500px;
+            margin: 0 auto;
+            width: 100%;
+            box-sizing: border-box;
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+         }
+         /*Styling für die einzelnen Gruppen label+input*/
+         .form-gruppe {
+            display: flex;
+            flex-direction: column;
+            gap: 5px; /*Abstand zwisxhen label und eingabefeld*/
+            margin-bottom: 20px;
+            width: 100%;
+            box-sizing: border-box;
+         }
+         .form-gruppe label {
+            font-weight: bold;
+            display: block;
+            width: auto;
+            min-width: auto;
+         }
+         .inner-form-box input,
+         .inner-form-box textarea {
+            display: block;
+            width: 100%;
+            padding:  10px 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+            font-family: inherit;
+            box-sizing: border-box;
+         }
+         /*Einheitlichs styling für Name , E- Mail und Nachricht*/
+         .message-field input,
+         .message-field textarea {
+            display: block;
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px; /* Schöne abgerundete Ecken*/
+            font-size: 14px;
+            font-family: inherit;
+            box-sizing: border-box;
+          
+         }
+
+         /*Fester Höhe und Dehnbarkeit für das Textfeld*/
+         .message-field textarea {
+            min-height: 150px;
+            resize: vertical; /* Erlaubt dem Nutzer nur das Ziehen nach unten*/
+         }
+
+         /*Effekt, wenn man in ein Feld klickt*/
+         .message-field input:focus,
+         .message-field textarea:focus {
+            outline: none;
+            border-color: #007acc;
+            box-shadow: 0 0 5px tgba(0,122,204,0.3);   
+         }
+
+         /*Der Absende-button: klein, zentriet und modern*/
+         .btn-send {
+            align-self: center; /*Zentriet den Button innerhalb der Flex-Box*/
+            width: auto; /*Verhindert ,dass der butzton die volle Bereite einnimmt*/
+            min-width: 160px; /*Gibt ihmeine schöne kompakte Mindestbereite*/
+            padding: 10px 20px;
+            background-color: #007acc; /*Hintergrundfarbe des Buttons*/
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.1s ease;
+         }
+
+         /* Hover-Effekt für den button*/
+         .btn-send:hover {
+            background-color: #2fa0a0; /* Beim Drüberfahren*/
+         }
+
+         /*Klick-Effekt für den Button*/
+         .btn-send:active {
+            transform: scale(0.98); /* Ganz leichter Druck-Effekt*/
+         }
+         /* Abstand nach dem Dopplepunkt*/
+         .contact-info p strong {
+            display: inline-block;
+            margin-right: 20px;
+         }
+         /*Container ,der doe beiden Buttons nebeneinander anordnet*/
+         .contact-buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+         }
+         /*Gemeinsames Styling für die beide neuen Buttons*/
+         .btn-phone, .btn-contact {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background-color: #007acc;
+            color: #ffffff !important;
+            padding: 12px 24px;
+            font-size: 14px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: background-color 0.3s ease;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.01);
+            border: none;
+         }
+         /* Hover-Effekt für beide Buttons*/
+         .btn-phone:hover, .btn-contact:hover {
+            background-color: #629bbd;
+            cursor: pointer;
+            color: #110d33 !important;
+         }
+         /* Icon-größe innerhalb der Buttons*/
+         .btn-phone i, .btn-contact i {
+            font-size: 14px;  
+         }
+         /*1. Das Telfon-Icon in Gelb*/
+         .btn-phone::before {
+         content: "\1F4DE";
+           font-family: Arial, sans-serif !important;
+           color: #ff4d4d;
+           font-size: 20px !important;
+           margin-right: 8px;
+           vertical-align: middle;
+           }
+
+         .btn-contact::before {
+            content: " \2709";
+            font-family: Arial, sans-serif !important;
+            color: #ff4d4d;
+            font-size: 20px !important;
+            margin-right: 8px;
+            vertical-align: middle;
+
+            
+         }
+         .btn-contact::before,.btn-phone::before {
+            filter: sepia(1) saturate(12) hue-rotate(50deg) brightness(0.9);
+         }
+        
+         
+
+         /*Der Rahmen um die Kontaktdaten*/
+         .contact-info {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            box-sizing: border-box;
+
+         }
+         /*Sorgt dafür ,dass Name ,Mail etc. sauber als Zeilen aufgeteilt werden*/
+         .contact-info p {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 12px 0;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #eee;
+         }
+         /* Entfernt die Trennlinie beim letzten Eintrag(Ort)*/
+         .contact.info p:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+         } 
+         /*Links im Kasten (E-Mail/Telefon)*/
+         .contact-info a {
+            color: #333;
+            text-decoration: none;
+
+         }
+         .contact-info a:hover {
+            color: #4caf50;
+         }
+         /*Footer- Styling*/
+         .site-footer {
+            background-color:#98faad; 
+            padding: 20px 0;
+            margin-top: 40px;
+            border-top: 1px solid #3a81c7;
+            font-family: sans-serif;
+            font-size: 14px;
+         }
+
+         .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            flex-wrap: wrap;
+         }
+         .footer-links a {
+            color: #0056b3;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: color 0.2s ease;
+
+         }
+         .footer-links a:hover {
+            color: #003d7a;
+            text-decoration: underline;
+         }
+
+         /*Beginnt der Bild Container*/
+         .bild {
+            flex: 1;
+            width: 50%;
+            display: flex;
+            justify-content: center;
+         }
+         .bild img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 50%;
+         }
+        /*Entet der Bild Container*/
+        
+      
+          /* Beginn Responsive  769px*/
+
+          @media (max-width: 768px){
+             body {
+               font-size: 15px;
+               line-height: 1.5;
+
+            }
+            .section {
+               padding: 40px 15px;
+               width: 100% ;
+               box-sizing: border-box;
+            }
+            .site-header {
+               padding: 20px 10px;
+               text-align: center;
+            }
+            .nav, nav, .navbar {
+              display: flex ;
+              flex-direction: column;
+              align-items: center;
+              gap: 12px;
+              padding: 15px 15px;
+              box-sizing: border-box;
+            }
+            .nav ul  {
+               display: flex;
+               flex-direction: column;
+               align-items: center;
+               width: 100%;
+               padding: 0;
+               margin: 0;
+               gap: 12px;
+              
+            }
+            .about-content {
+               flex-direction: column-reverse !important;
+               padding: 20px !important;
+               gap: 30px !important;
+               width: 100% !important;
+               box-sizing: border-box !important;
+            }
+            .about-content p {
+               width: 100% !important;
+               box-sizing: border-box;
+            }
+            #ueber-mich-bild {
+               width: 100% !important;
+               max-width: 100% !important;
+               height: 3800px !important;
+               background-size: cover !important;
+               background-position: center 20%!important;
+               margin: 0 auto !important;
+               box-sizing: border-box !important;
+            }
+            #projekte .projekt-grid, #projekte .projekte-container {
+               display: flex;
+               flex-direction: column;
+               align-items: center;
+               gap: 20px;
+            }
+            #skills .skills-grid, #skills-container {
+               display: flex;
+               flex-wrap: wrap;
+               justify-content: center;
+               gap: 15px;
+            }
+            .cv-row  {
+               display: flex;
+               flex-direction: column;
+               align-items: flex-start;
+               gap: 8px;
+               margin-bottom: 30px;
+               width: 100%;
+               
+            }
+            .cv-row .label {
+               width: 100%;
+               font-weight: bold;
+               color: #333 ;
+            
+            }
+            .cv-row .value {
+               width: 100% ;
+               min-width: 0 ;
+            }
+            .cv-row .value ul {
+               padding-left: 20px ;
+               margin-top: 8px;
+
+            }
+            .cv-row .value li {
+               margin-bottom: 6px;
+               
+            }
+
+            .contact-content{
+               display: flex ;
+               flex-direction: column;
+               align-items: center ;
+               gap: 40px ;
+               width: 100%;
+            }
+
+            .contact-info {
+               width: 100%;
+               text-align: center ;
+               display: flex ;
+               flex-direction: column;
+               align-items: center ;
+            }
+            .contact-info p {
+               display: flex ;
+               flex-direction: column ;
+               align-items: center ;
+               text-align: center ;
+               width: 100%;
+               margin-bottom: 2px ;
+               font-size: 16px ;
+            }
+            .contact-info p strong {
+               margin-bottom: 1px ;
+               color: #333333 ;
+            }
+            .contact-info p a {
+               word-break: break-all;
+               text-align: center;
+            }
+
+            .contact-buttons {
+               display: flex ;
+               flex-direction: column ;
+               align-items: center ;
+               gap: 12px ;
+               margin-top: 20px ;
+            }
+            .contact-buttons a {
+               width: 100% ;
+               max-width: 280px;
+               text-align: center ;
+            }
+            .message-field, form {
+               max-width: 100% !important;
+               width: 100% !important;
+              
+            }
+            .form-gruppe {
+               width: 100% ;
+               display: flex ;
+               flex-direction: column ;
+               align-items: center ;
+               margin-bottom: 20px ;
+            }
+            .form-gruppe .label {
+               align-self: center ;
+               margin-bottom: 6px ;
+
+            }
+
+            .form-gruppe input,
+            .form-gruppe textarea,
+            .btn-send {
+               width: 100%;
+               box-sizing: border-box ;
+               text-align: left;
+            }
+            .btn-send {
+               text-align: center ;
+               max-width:200px ;
+            }
+
+            .site-footer {
+               background-color: #d4f7a7;
+               padding: 20px 15px;
+
+            }
+            .site-footer .footer-content {
+               display: flex;
+               flex-direction: column;
+               align-items: center;
+               text-align: center;
+               gap: 15px;
+            }
+            .site-footer .footer-links {
+               display: flex;
+               flex-direction: column;
+               gap: 10px;
+               padding: 0;
+            }
+            .inner-form-box {
+               width: 100% !important;
+               max-width: 100% !important;
+               box-sizing: border-box;
+             
+            }
+            .form-gruppe {
+               display: flex;
+               flex-direction: column;
+               gap: 6px;
+               width: 100%;
+               box-sizing: border-box;
+            }
+            .form-gruppe input,
+            .form-gruppe textarea {
+               width: 100%;
+               padding: 12px;
+               border: 1px solid #ccc;
+               border-radius: 4px;
+               font-size: 16px;
+               box-sizing: border-box;
+            }
+            .form-gruppe textarea {
+               resize: vertical;
+               min-height: 100px;
+            }
+          }
+
+         /* Entet Responsive Smartpone & Tablet Layout für Bildschrim unter 768px*/
+
+         /* Beginnt Für Handys*/
+         
