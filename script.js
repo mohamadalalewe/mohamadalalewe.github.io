@@ -1,15 +1,15 @@
 
 
 
-const nav = document.getElementById('nav-links');
+//const nav = document.getElementById('nav-links');
 
-document.body.addEventListener('click',() => {
-    if (nav.style.opacity === '0') {
-        nav.style.opacity = '1';
-        nav.style.pointerEvents ='auto';
+//document.body.addEventListener('click',() => {
+// if (nav.style.opacity === '0') {
+//     nav.style.opacity = '1';
+//     nav.style.pointerEvents ='auto';
 
-    } else {
-        nav.style.opacity = '0';
-        nav.style.pointerEvents ='none';
-    }
-});
+// } else {
+//    nav.style.opacity = '0';
+//    nav.style.pointerEvents ='none';
+//  }
+// });

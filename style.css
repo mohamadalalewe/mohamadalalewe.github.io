@@ -4,7 +4,7 @@
 
              /*Hintergrund für die gesamte Seite */
              body {
-                background-color: #3dbde4;
+                background-color: #e8f3f2b2;
                 font-family: Arial, sans-serif;
                 color: #333333;
                 line-height: 1.6;
@@ -16,7 +16,7 @@
              .header,
              .hero {
                 text-align: center;
-                padding: 40px 20px;
+                padding: 40px 0px;
              }
 
              header h1,
@@ -793,8 +793,49 @@
                    resize: vertical;
                    min-height: 100px;
                 }
+
              }
 
-             /* Entet Responsive Smartpone & Tablet Layout für Bildschrim unter 768px*/
+             /*Logo Bereich*/
+             .header-title {
+                display: flex;
+                align-items: center;
+                justify-content: flex-start;
+                gap: 20px;
+                margin-bottom: 10px;
+             }
 
-             /* Beginnt Für Handys*/
+             .logo-circle {
+                width: 75px;
+                height: 75px;
+                border-radius: 50%;
+                overflow: hidden;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                object-fit: contain;
+                box-shadow: 0 4px 10x rgba(0, 0, 0, 0.15);
+                flex-shrink: 0;
+             }
+
+             .header-logo {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+             }
+
+             .header-title h1 {
+                margin: 0;
+             }
+
+             .site-header .header-title,
+             .site-header>p {
+                width: 90%;
+                max-width: 1240px;
+                margin-left: auto;
+                margin-right: auto;
+                padding-left: 0px;
+                padding-right: 25px;
+                box-sizing: border-box;
+                text-align: left;
+             }
