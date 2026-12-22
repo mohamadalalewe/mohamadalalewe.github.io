@@ -26,22 +26,31 @@
              }
 
              /* Die Navigation schicker machen */
-             .nav {
-                background-color: #333;
-                padding: 15px 30px;
-                display: flex !important;
-                gap: 30px !important;
-                justify-content: flex-end;
 
+
+             .nav {
+                background: rgba(85, 219, 243, 0.18);
+                backdrop-filter: blur(8px);
+                padding: 12px 24px;
+                display: flex;
+                gap: 24px;
+                justify-content: flex-end;
+                align-items: center;
+                border-radius: 14px;
+                border: 1px solid rgba(85, 219, 243, 0.18);
              }
 
              .nav a {
-                color: #ffffff;
+                color: #131414;
                 text-decoration: none;
-                font-weight: bold;
+                font-weight: 600;
                 font-size: 16px;
-
+                padding: 6px 10px;
+                border-radius: 8px;
+                transition: color 0.2s ease, background-color 0.2s ease;
              }
+
+
 
              .nav a:hover {
                 color: #4caf50;
@@ -568,23 +577,51 @@
                 .nav,
                 nav,
                 .navbar {
+                   position: relative;
                    display: flex;
                    flex-direction: column;
-                   align-items: center;
-                   gap: 12px;
-                   padding: 15px 15px;
+                   align-items: stretch;
+                   gap: 8px;
+                   padding: 12px 16px;
                    box-sizing: border-box;
                 }
 
-                .nav ul {
+                .js-burger-menu.open {
                    display: flex;
                    flex-direction: column;
-                   align-items: center;
+                   align-items: stretch;
                    width: 100%;
-                   padding: 0;
-                   margin: 0;
-                   gap: 12px;
+                   padding: 10px 16px 14px;
+                   gap: 4px;
+                   background: rgba(255, 255, 255, 0.94) !important;
+                   backdrop-filter: blur(12px);
+                   border: 1px solid rgba(85, 219, 243, 0.45);
+                   border-top: 0;
+                   border-radius: 0 0 16px 16px;
+                   box-shadow: 0 18px 36px rgba(15, 23, 42, 0.14);
+                   box-sizing: border-box;
+                }
 
+                .js-burger-menu a {
+                   display: block;
+                   padding: 12px 10px;
+                   text-align: center;
+                   color: #0f172a !important;
+                   font-weight: 600;
+                   text-decoration: none;
+                   border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+                   border-radius: 8px;
+                   transition: background-color 0.2s ease, color 0.2s ease;
+                }
+
+                .js-burger-menu a:hover,
+                .js-burger-menu a:focus-visible {
+                   background: rgba(85, 219, 243, 0.16);
+                   color: #0284c7 !important;
+                }
+
+                .js-burger-menu a:last-child {
+                   border-bottom: 0;
                 }
 
                 .about-content {
